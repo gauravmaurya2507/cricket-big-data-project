@@ -4,7 +4,6 @@
 # environment_version = "5"
 # ///
 # DBTITLE 1,Importing Libraries
-
 import json
 from pyspark.sql.functions import *
 from pyspark.sql.types import *
@@ -18,10 +17,10 @@ raw_json = bronze_df.select("raw_json").collect()[0]['raw_json']
 
 api_data = json.loads(raw_json)
 
-matches=api_data.get("data",[])
+matches=api_data.get("data",[])   
 
 print("Toatl Matches Found: ",len(matches))
-print(matches[0] if len(matches)>0 else "NO Matches Found")
+print(matches[0] if len(matches)>0 else " NO Matches Found ")
 
 # COMMAND ----------
 
