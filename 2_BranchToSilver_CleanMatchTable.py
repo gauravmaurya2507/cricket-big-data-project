@@ -51,7 +51,7 @@ for match in matches:
     silver_rows.append({
         "match_id":match.get("id"),
         "match_name":match.get("name"),
-        "match_type":match.get("match_type"),
+        "match_type":match.get("matchType"),
         "match_status":match.get("status"),
         "match_venue":match.get("venue"),
         "match_date":match.get("date"),
